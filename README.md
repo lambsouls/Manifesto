@@ -49,3 +49,7 @@ If you sympathize with, support, or are curious about communism, you can directl
 
 
 *最后更新 / Last updated: 2025年12月3日*
+
+---
+
+记录踩过的坑：[lambsouls 的技术博客](https://blog.lambsouls.cn)
